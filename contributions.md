@@ -69,6 +69,12 @@ This page is generated from GitHub's public contribution data for [@savinmikhail
 - [PR amocrm/amocrm-api-php#562: Issue 561](https://github.com/amocrm/amocrm-api-php/pull/562) — merged · 2024-04-25
 - [Issue amocrm/amocrm-api-php#561: Events Filter](https://github.com/amocrm/amocrm-api-php/issues/561) — closed · 2024-04-25
 
+## opis
+
+- [1 commit to opis/string](https://github.com/opis/string) · 2026-11-24
+- [PR opis/string#9: fix: suppress PHP 8.4 ArrayAccess deprecations](https://github.com/opis/string/pull/9) — merged · 2026-04-24
+- [Issue opis/string#8: PHP 8.4 deprecation: UnicodeString ArrayAccess methods are missing void return types](https://github.com/opis/string/issues/8) — closed · 2026-04-24
+
 ## docker
 
 - [Issue docker/compose#14356: \[FEATURE\] Declare sensitive variables and redact config output by default](https://github.com/docker/compose/issues/14356) — open · 2026-10-17
@@ -116,11 +122,6 @@ This page is generated from GitHub's public contribution data for [@savinmikhail
 - [Issue golang/go#81253: cmd/go: host-only .netrc entries do not match HTTPS proxy URLs with explicit ports](https://github.com/golang/go/issues/81253) — closed · 2026-08-31
 - [Issue golang/go#81248: x/website: document GOAUTH for private module proxies](https://github.com/golang/go/issues/81248) — closed · 2026-08-31
 
-## opis
-
-- [PR opis/string#9: fix: suppress PHP 8.4 ArrayAccess deprecations](https://github.com/opis/string/pull/9) — open · 2026-04-24
-- [Issue opis/string#8: PHP 8.4 deprecation: UnicodeString ArrayAccess methods are missing void return types](https://github.com/opis/string/issues/8) — open · 2026-04-24
-
 ## JetBrains
 
 - [PR JetBrains/phpstorm-stubs#1719: feat: add .gitattributes for export-ignore](https://github.com/JetBrains/phpstorm-stubs/pull/1719) — merged · 2025-02-22
@@ -143,11 +144,11 @@ This page is generated from GitHub's public contribution data for [@savinmikhail
 
 ## umami-software
 
-- [PR umami-software/umami#4635: fix(i18n): correct Russian translation of Breakdown](https://github.com/umami-software/umami/pull/4635) — open · 2026-10-17
+- [PR umami-software/umami#4635: fix(i18n): correct Russian translation of Breakdown](https://github.com/umami-software/umami/pull/4635) — merged · 2026-10-17
 
 ## ruby
 
-- [Issue ruby/rubygems#9831: Should gem sources and gem env redact credentials embedded in source URLs?](https://github.com/ruby/rubygems/issues/9831) — open · 2026-08-31
+- [Issue ruby/rubygems#9831: Should gem sources and gem env redact credentials embedded in source URLs?](https://github.com/ruby/rubygems/issues/9831) — closed · 2026-08-31
 
 ## auth0
 
