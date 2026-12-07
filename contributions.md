@@ -117,6 +117,11 @@ This page is generated from GitHub's public contribution data for [@savinmikhail
 - [Issue rectorphp/rector#8709: DataProviderAttributeToAnnotationRector](https://github.com/rectorphp/rector/issues/8709) — closed · 2024-07-03
 - [Issue rectorphp/rector#8704: PHP version-dependent constant handling](https://github.com/rectorphp/rector/issues/8704) — closed · 2024-06-29
 
+## umami-software
+
+- [PR umami-software/umami#4635: fix(i18n): correct Russian translation of Breakdown](https://github.com/umami-software/umami/pull/4635) — merged · 2026-10-17
+- [1 commit to umami-software/umami](https://github.com/umami-software/umami) · 2026-10-17
+
 ## golang
 
 - [Issue golang/go#81253: cmd/go: host-only .netrc entries do not match HTTPS proxy URLs with explicit ports](https://github.com/golang/go/issues/81253) — closed · 2026-08-31
@@ -141,10 +146,6 @@ This page is generated from GitHub's public contribution data for [@savinmikhail
 
 - [1 commit to ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) · 2024-07-21
 - [PR ClickHouse/ClickHouse#66806: Translate playground page in ru locale to russian](https://github.com/ClickHouse/ClickHouse/pull/66806) — merged · 2024-07-21
-
-## umami-software
-
-- [PR umami-software/umami#4635: fix(i18n): correct Russian translation of Breakdown](https://github.com/umami-software/umami/pull/4635) — merged · 2026-10-17
 
 ## ruby
 
