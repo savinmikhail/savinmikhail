@@ -1,0 +1,67 @@
+name: Update profile stats
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/update-profile-stats.yml
+  schedule:
+    - cron: '23 3 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-stats
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the profile repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Generate GitHub stats
+        uses: readme-tools/github-readme-stats-action@d82657a0e215a28ec48bfc9b3987999a279f93be # v1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=transparent
+          path: assets/github-stats/stats.svg
+
+      - name: Generate top languages
+        uses: readme-tools/github-readme-stats-action@d82657a0e215a28ec48bfc9b3987999a279f93be # v1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&theme=transparent&exclude_repo=paisa-ui
+          path: assets/github-stats/top-langs.svg
+
+      - name: Verify both cards rendered successfully
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from xml.etree import ElementTree
+
+          cards = {"stats.svg": "GitHub Stats", "top-langs.svg": "Most Used Languages"}
+          for filename, expected_text in cards.items():
+              path = Path("assets/github-stats") / filename
+              svg = ElementTree.parse(path).getroot()
+              if svg.tag != "{http://www.w3.org/2000/svg}svg" or expected_text not in "".join(svg.itertext()):
+                  raise SystemExit(f"{path} did not render the expected card")
+          PY
+
+      - name: Commit refreshed cards
+        run: |
+          git add assets/github-stats/stats.svg assets/github-stats/top-langs.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: update profile stats cards'
+          git pull --rebase origin main
+          git push origin HEAD:main
