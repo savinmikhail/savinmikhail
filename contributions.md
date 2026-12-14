@@ -14,21 +14,24 @@ This page is generated from GitHub's public contribution data for [@savinmikhail
 - [PR context-hub/generator#268: Add named arguments via dedicated rector rule](https://github.com/context-hub/generator/pull/268) — closed · 2025-10-03
 - [Issue context-hub/generator#266: \[Discussion\] Support codex's mcp config?](https://github.com/context-hub/generator/issues/266) — closed · 2025-10-03
 
-## msavin-mentoring
-
-- [11 commits to msavin-mentoring/resume-workbench-guide](https://github.com/msavin-mentoring/resume-workbench-guide) · 2026-11-03
-- [2 commits to msavin-mentoring/.github](https://github.com/msavin-mentoring/.github) · 2026-01-25
-
 ## symfony
 
+- [PR symfony/symfony-docs#23601: \[Messenger\] Explain the AMQP sasl_method option](https://github.com/symfony/symfony-docs/pull/23601) — merged · 2026-12-10
+- [PR symfony/symfony-docs#23600: \[Messenger\] Document user as an alias for the AMQP login option](https://github.com/symfony/symfony-docs/pull/23600) — merged · 2026-12-10
+- [PR symfony/symfony-docs#23599: \[Messenger\] Document the AMQP rpc_timeout option](https://github.com/symfony/symfony-docs/pull/23599) — merged · 2026-12-10
+- [4 commits to symfony/symfony-docs](https://github.com/symfony/symfony-docs) · 2026-12-10
 - [PR symfony/symfony-docs#22849:  Fix PHP preloading link](https://github.com/symfony/symfony-docs/pull/22849) — merged · 2026-08-27
-- [1 commit to symfony/symfony-docs](https://github.com/symfony/symfony-docs) · 2026-08-27
 - [Issue symfony/symfony-docs#21368: The page with opensearch support returns 500 error code](https://github.com/symfony/symfony-docs/issues/21368) — closed · 2025-09-12
 - [1 commit to symfony/webpack-encore-bundle](https://github.com/symfony/webpack-encore-bundle) · 2025-04-29
 - [PR symfony/webpack-encore-bundle#245: Unused files in distribution not ignored for export in gitignore ](https://github.com/symfony/webpack-encore-bundle/pull/245) — merged · 2025-04-28
 - [Issue symfony/webpack-encore-bundle#244: Unused files in distribution not ignored for export in gitignore](https://github.com/symfony/webpack-encore-bundle/issues/244) — closed · 2025-04-26
 - [Issue symfony/maker-bundle#1694: Unused files in distribution not ignored for export in gitignore](https://github.com/symfony/maker-bundle/issues/1694) — closed · 2025-04-26
 - [Issue symfony/maker-bundle#1693: Link to the documentation from README returns 404 error](https://github.com/symfony/maker-bundle/issues/1693) — closed · 2025-04-26
+
+## msavin-mentoring
+
+- [11 commits to msavin-mentoring/resume-workbench-guide](https://github.com/msavin-mentoring/resume-workbench-guide) · 2026-11-03
+- [2 commits to msavin-mentoring/.github](https://github.com/msavin-mentoring/.github) · 2026-01-25
 
 ## doctrine
 
@@ -58,8 +61,9 @@ This page is generated from GitHub's public contribution data for [@savinmikhail
 
 ## PHP-CS-Fixer
 
-- [PR PHP-CS-Fixer/PHP-CS-Fixer#9778: fix: normalize multiline DocBlock boundaries](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/9778) — open · 2026-08-12
-- [Issue PHP-CS-Fixer/PHP-CS-Fixer#9777: phpdoc_line_span does not normalize multiline DocBlock boundaries](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/9777) — open · 2026-08-12
+- [1 commit to PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer) · 2026-12-14
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#9778: fix: normalize multiline DocBlock boundaries](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/9778) — merged · 2026-08-12
+- [Issue PHP-CS-Fixer/PHP-CS-Fixer#9777: phpdoc_line_span does not normalize multiline DocBlock boundaries](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/9777) — closed · 2026-08-12
 - [PR PHP-CS-Fixer/PHP-CS-Fixer#9776: fix: handle DocBlock boundaries when ordering annotations](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/9776) — open · 2026-08-12
 - [Issue PHP-CS-Fixer/PHP-CS-Fixer#9775: Annotation ordering mishandles DocBlock boundary lines](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/9775) — open · 2026-08-12
 
