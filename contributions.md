@@ -33,6 +33,18 @@ This page is generated from GitHub's public contribution data for [@savinmikhail
 - [11 commits to msavin-mentoring/resume-workbench-guide](https://github.com/msavin-mentoring/resume-workbench-guide) · 2026-11-03
 - [2 commits to msavin-mentoring/.github](https://github.com/msavin-mentoring/.github) · 2026-01-25
 
+## PHP-CS-Fixer
+
+- [4 commits to PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer) · 2026-12-21
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10090: fix: `PhpdocOrderByValueFixer` - sort methods and properties by their declared names](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10090) — merged · 2026-12-18
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10089: fix: `PhpdocOrderFixer` - avoid duplicating annotations containing glob patterns](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10089) — merged · 2026-12-18
+- [Issue PHP-CS-Fixer/PHP-CS-Fixer#10088: `phpdoc_order_by_value` sorts methods and properties by references in their descriptions](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/10088) — closed · 2026-12-18
+- [Issue PHP-CS-Fixer/PHP-CS-Fixer#10087: `phpdoc_order` duplicates annotations containing a glob such as `src/**`](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/10087) — closed · 2026-12-18
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#9778: fix: normalize multiline DocBlock boundaries](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/9778) — merged · 2026-08-12
+- [Issue PHP-CS-Fixer/PHP-CS-Fixer#9777: phpdoc_line_span does not normalize multiline DocBlock boundaries](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/9777) — closed · 2026-08-12
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#9776: fix: handle DocBlock boundaries when ordering annotations](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/9776) — merged · 2026-08-12
+- [Issue PHP-CS-Fixer/PHP-CS-Fixer#9775: Annotation ordering mishandles DocBlock boundary lines](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/9775) — closed · 2026-08-12
+
 ## doctrine
 
 - [2 commits to doctrine/orm](https://github.com/doctrine/orm) · 2026-06-19
@@ -58,14 +70,6 @@ This page is generated from GitHub's public contribution data for [@savinmikhail
 - [PR vimeo/psalm#11407: InvalidNamedArgument "objectOrClass" for ReflectionClass constructor due to incorrect stub](https://github.com/vimeo/psalm/pull/11407) — merged · 2025-04-26
 - [Issue vimeo/psalm#11406: InvalidNamedArgument "objectOrClass" for ReflectionClass constructor due to incorrect stub](https://github.com/vimeo/psalm/issues/11406) — closed · 2025-04-26
 - [2 commits to vimeo/psalm](https://github.com/vimeo/psalm) · 2025-04-26
-
-## PHP-CS-Fixer
-
-- [1 commit to PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer) · 2026-12-14
-- [PR PHP-CS-Fixer/PHP-CS-Fixer#9778: fix: normalize multiline DocBlock boundaries](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/9778) — merged · 2026-08-12
-- [Issue PHP-CS-Fixer/PHP-CS-Fixer#9777: phpdoc_line_span does not normalize multiline DocBlock boundaries](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/9777) — closed · 2026-08-12
-- [PR PHP-CS-Fixer/PHP-CS-Fixer#9776: fix: handle DocBlock boundaries when ordering annotations](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/9776) — open · 2026-08-12
-- [Issue PHP-CS-Fixer/PHP-CS-Fixer#9775: Annotation ordering mishandles DocBlock boundary lines](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/9775) — open · 2026-08-12
 
 ## amocrm
 
